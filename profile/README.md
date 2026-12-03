@@ -15,6 +15,12 @@ Anvil Point Security hardens the software and systems people depend on, and buil
 
 | Project | What changed | Record |
 |---|---|---|
+| Open OnDemand | Interactive app forms now sanitize the app description, the same as the form header and help text. | [#6185](https://github.com/OSC/ondemand/pull/6185) |
+| Oxidized | `oxidized --support` now redacts the HTTP source's `pass` key. | [#3986](https://github.com/ytti/oxidized/pull/3986) |
+| UnPoller | The OTel HTTP exporter now works with the URL it documents, and uses TLS for an `https://` collector. | [#1161](https://github.com/unpoller/unpoller/pull/1161) |
+| autobrr | The notification API now redacts webhook URLs. | [#2865](https://github.com/autobrr/autobrr/pull/2865) |
+| mc-router | The API server now closes connections that don't finish their headers. | [#679](https://github.com/itzg/mc-router/pull/679) |
+| adguardhome-sync | The logged config now masks the AdGuard Home cookies. | [#1009](https://github.com/bakito/adguardhome-sync/pull/1009) |
 | Mealie | Reported privately: the Paprika import unzipped gzipped recipes with no size limit. The maintainer fixed it in 3.31.0 and published the advisory. | [GHSA-g8p4-w9f8-6cc6](https://github.com/mealie-recipes/mealie/security/advisories/GHSA-g8p4-w9f8-6cc6) |
 | Garry's Mod | Traitors can no longer use `ttt_c4_disarm` to disarm a living traitor's C4. | [#2566](https://github.com/Facepunch/garrysmod/pull/2566) |
 | Garry's Mod | The `ttt_mute_team` command now ignores modes it doesn't know. | [#2565](https://github.com/Facepunch/garrysmod/pull/2565) |
@@ -25,7 +31,7 @@ Anvil Point Security hardens the software and systems people depend on, and buil
 | Microsoft APM | Package downloads over HTTPS can now trust a corporate CA bundle. | [#2741](https://github.com/microsoft/apm/pull/2741) |
 | Gotify | The server now limits the size of a request body. | [#1073](https://github.com/gotify/server/pull/1073) |
 
-In review: Open OnDemand [#6185](https://github.com/OSC/ondemand/pull/6185), which sanitizes the app description on interactive app forms, the same as the form header and help text on that page.
+In review: Headplane [#701](https://github.com/tale/headplane/pull/701), which sets `HttpOnly` on session cookies.
 
 ### Disclosure
 
