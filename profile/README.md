@@ -15,6 +15,13 @@ Anvil Point Security hardens the software and systems people depend on, and buil
 
 | Project | What changed | Record |
 |---|---|---|
+| VaulTLS | Certificate password responses now send `Cache-Control: no-store`. | [#295](https://github.com/7ritn/VaulTLS/pull/295) |
+| Flux Security | The setuid IMP's path check no longer trusts the caller's group ID. | [#250](https://github.com/flux-framework/flux-security/pull/250) |
+| Flux Security | The IMP's environment filter no longer skips the entry after one it removes. | [#249](https://github.com/flux-framework/flux-security/pull/249) |
+| Go Hass Agent | New log files are now created with restricted permissions. | [#1018](https://github.com/joshuar/go-hass-agent/pull/1018) |
+| changedetection.io | Reported privately: changing the password left other logged-in sessions signed in. The maintainer fixed it in 0.71.1 and published the advisory. | [GHSA-3v5c-7mwv-xjrh](https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-3v5c-7mwv-xjrh) |
+| sql_exporter | Config error messages now redact `Secret` values. | [#1197](https://github.com/burningalchemist/sql_exporter/pull/1197) |
+| Headplane | Session cookies are now set `HttpOnly`. | [#701](https://github.com/tale/headplane/pull/701) |
 | Open OnDemand | Interactive app forms now sanitize the app description, the same as the form header and help text. | [#6185](https://github.com/OSC/ondemand/pull/6185) |
 | Oxidized | `oxidized --support` now redacts the HTTP source's `pass` key. | [#3986](https://github.com/ytti/oxidized/pull/3986) |
 | UnPoller | The OTel HTTP exporter now works with the URL it documents, and uses TLS for an `https://` collector. | [#1161](https://github.com/unpoller/unpoller/pull/1161) |
@@ -30,8 +37,6 @@ Anvil Point Security hardens the software and systems people depend on, and buil
 | Homarr | Failed logins now log the client's IP address. | [#7242](https://github.com/homarr-labs/homarr/pull/7242) |
 | Microsoft APM | Package downloads over HTTPS can now trust a corporate CA bundle. | [#2741](https://github.com/microsoft/apm/pull/2741) |
 | Gotify | The server now limits the size of a request body. | [#1073](https://github.com/gotify/server/pull/1073) |
-
-In review: Headplane [#701](https://github.com/tale/headplane/pull/701), which sets `HttpOnly` on session cookies.
 
 ### Disclosure
 
